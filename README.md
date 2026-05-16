@@ -41,3 +41,10 @@ void loop() {
     }
   }
 }
+
+#output
+
+<img width="1903" height="891" alt="Image" src="https://github.com/user-attachments/assets/3abc8cb6-e6e6-4ef0-ac43-912af20c7927" />
+<img width="1877" height="876" alt="Image" src="https://github.com/user-attachments/assets/4212c5f7-1520-4842-a9d7-c4443ced8ed8" />
+<img width="1898" height="888" alt="Image" src="https://github.com/user-attachments/assets/b38f51f9-9b8c-439c-98cc-f1e2abb61937" />
+<img width="1898" height="901" alt="Image" src="https://github.com/user-attachments/assets/6757f4bc-b79d-44af-b276-0ce6fcb3ea0d" />
